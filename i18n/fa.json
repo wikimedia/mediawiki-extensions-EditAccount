@@ -2,11 +2,13 @@
 	"@metadata": {
 		"authors": [
 			"BlueDevil",
+			"LProfo",
 			"Rulebased",
 			"ZxxZxxZ"
 		]
 	},
 	"editaccount": "ویرایش حساب کاربری",
+	"editaccount-submit-account": "مدیریت حساب",
 	"editaccount-label-realname": "تعیین نام واقعی جدید",
 	"editaccount-submit-close": "بستن حساب کاربری",
 	"editaccount-error-email": "آدرس ایمیل تغییر نکرد. دوباره تلاش کنید.",
